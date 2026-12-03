@@ -1,0 +1,31 @@
+:root { --bg: #faf9f6; --fg: #1a1a1a; --muted: #666; --border: #e5e5e5; }
+.dark { --bg: #121212; --fg: #eaeaea; --muted: #999; --border: #2a2a2a; }
+
+body {
+  max-width: 650px;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+  font: 1.1rem/1.7 Georgia, serif;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+a { color: inherit; text-decoration: none; }
+button { background: none; border: none; color: inherit; font-size: 1.2rem; cursor: pointer; }
+
+.post { display: block; font-size: 1.4rem; margin-bottom: 1.25rem; text-transform: capitalize; }
+.post:hover, article a { text-decoration: underline; }
+
+article { margin-top: 1.5rem; }
+pre, code { font-family: monospace; font-size: 0.9em; background: var(--border); padding: 0.15em 0.3em; border-radius: 4px; }
+pre { padding: 1rem; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+blockquote { border-left: 2px solid var(--fg); margin-left: 0; padding-left: 1rem; color: var(--muted); }
