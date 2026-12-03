@@ -172,7 +172,7 @@ detailed look at it and test what happens for some possible constellations. We
 will always look at the last line segment of the polygon (segment g) that
 connects the point G with the point A.
 
-![Polygon 1](./polygon1.png "Polygon 1")
+![Polygon 1](../assets/polygon1.png "Polygon 1")
 
 Let's check for the test points H, I and J and fill the numbers:
 
@@ -206,7 +206,7 @@ It is crucial, that the collisions with vertices are evaluated that way. The
 algorithm would return false values, if it would count the collision with the
 upper vertex. It is worth to look at one more example.
 
-![Polygon 3](./polygon3.png "Polygon 3")
+![Polygon 3](../assets/polygon3.png "Polygon 3")
 
 If the algorithm would count the collision with the upper vertex you would get
 three (lower vertex of line segment c, upper vertex of line segment d and line
@@ -219,11 +219,11 @@ illustration from
 [Mark VandeWettering](https://web.archive.org/web/20180524215455/http://jedi.ks.uiuc.edu/~johns/raytracer/rtn/rtnv3n4.html#art22)
 was helpful to understand the problem better.
 
-![Schematic illustration from Mark VandeWettering](./vertices_collisions.png "Schematic illustration from Mark VandeWettering on how to count collisions with vertices")
+![Schematic illustration from Mark VandeWettering](../assets/vertices_collisions.png "Schematic illustration from Mark VandeWettering on how to count collisions with vertices")
 
 Let's have a look at a different constellation.
 
-![Polygon 2](./polygon2.png "Polygon 2")
+![Polygon 2](../assets/polygon2.png "Polygon 2")
 
 Let's check for the test point H and fill the numbers:
 
